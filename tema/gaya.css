@@ -1,0 +1,26 @@
+/*
+ * Tampilan toko (MILIK ANDA — bebas diubah, tidak disentuh pembaruan otomatis).
+ *
+ * Gaya lengkap ada di inti/dasar.css (ikut pembaruan otomatis) dan dimuat SEBELUM berkas ini.
+ * Di sini cukup menimpa token yang ingin diubah, atau menambah aturan CSS Anda sendiri di bawah.
+ * Warna merek diisi otomatis dari warna toko di panel (--warna-merek); turunannya dihitung sendiri.
+ *
+ * Baris --kit-gaya di bawah JANGAN dihapus: penanda bahwa berkas ini versi v1.1 (berisi token saja).
+ */
+:root {
+  --kit-gaya: 2;
+
+  /* Contoh (hapus tanda komentar untuk memakai):
+  --warna-merek: #0f766e;      warna cadangan bila toko belum memilih warna
+  --radius: 12px;              sudut kartu
+  --radius-kecil: 10px;        sudut tombol & isian
+  --font-ui: "Inter", system-ui, sans-serif;
+  --latar: #ffffff;
+  --latar-2: #f6f7f6;
+  --lebar: 1200px;             lebar maksimal isi halaman
+  */
+}
+
+/* Tema gelap mengikuti setelan perangkat. Paksa selalu terang dengan <html data-tema="terang">. */
+
+/* ===== Aturan tambahan Anda ===== */

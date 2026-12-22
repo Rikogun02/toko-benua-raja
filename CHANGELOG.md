@@ -1,0 +1,42 @@
+# toko-html
+
+## 1.2.0
+
+No changes in this release.
+
+## 1.1.0
+
+### Minor Changes
+
+- Tampilan v1.1 "Etalase": beranda katalog (cari model, harga mulai per jenis, kisi penyedia berlogo, etalase, kode
+  multi-endpoint, tabel paket + bonus, kalkulator biaya, FAQ), halaman Model baru (saring penyedia/harga/akses, urut,
+  halaman), detail model, Panduan mulai cepat, dasbor bersidebar bergrup dengan grafik pemakaian Rupiah, Kunci API, Tagihan.
+  SDK: tipe Model + `provider`, `provider_name`, `logo`, `logo_mono`, `description`, `media`; Usage + `rupiah`/`display`
+  per hari dan per model; mode contoh 13 model berlogo. Batas ukuran IIFE 15 KB gzip.
+
+## 1.0.4
+
+### Patch Changes
+
+- Daftar model menampilkan musik, video, dan suara dengan harga per satuan
+
+## 1.0.3
+
+No changes in this release.
+
+## 1.0.2
+
+### Patch Changes
+
+- Paket terbit di npm: starter HTML kembali memuat SDK dari jsDelivr (cadangan salinan lokal tetap), template Next.js bergantung ke `@bangunweb/toko` dari npm, dokumentasi tanpa kotak "npm belum terbit".
+
+## 1.0.1
+
+### Patch Changes
+
+- Perbaikan sesudah rilis pertama. SDK: GET diulang sekali saat timeout/jaringan putus (POST tidak pernah), `apiUrl`
+  berakhiran `/v1` dinormalkan, Node 18 ditolak dengan galat jelas `not_supported` (butuh Node 20+). Starter: daftar akun
+  diulang otomatis bila jawaban hilang, bilah Bayar lengket di HP, merek toko tetap tampil saat server lambat (tombol
+  "Coba lagi"), tagihan menampilkan tanggal, daftar model dipotong 30 baris, pesan galat Daftar lebih jelas. ZIP HTML
+  memakai SDK salinan lokal selama paket npm belum terbit (tanpa galat 404 CDN). Docs: status npm, sumber IP klien yang
+  aman, pratinjau tautan, logo baru.
